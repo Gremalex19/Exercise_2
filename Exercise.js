@@ -19,8 +19,11 @@ for (let i = 0; i < Array.length; i++) {
 //Part 3
 
 for (let i = 0; i < Array.length; i++) {
+  if (Array[i] === 10) {
+    break; 
+  }
   if (Array[i] % 2 === 0) {
-    continue;   
+    continue;
   }
   console.log(Array[i]);
 }
